@@ -1,0 +1,5 @@
+{
+  "meta.title": "Model catalog sync",
+  "meta.description": "Imports the models a provider catalog publishes into a route's model list, keeping only the ones that answer a real DSH request.",
+  "meta.detail": "README.md"
+}

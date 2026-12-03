@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Model sync">
+  <defs>
+    <linearGradient id="msArrow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4c8dff"/>
+      <stop offset="1" stop-color="#2f6fe0"/>
+    </linearGradient>
+  </defs>
+  <!-- Catalog stack: three rows standing in for a model list. -->
+  <rect x="6.5" y="8" width="17" height="3.4" rx="1.7" fill="#3c4a63" opacity="0.55"/>
+  <rect x="6.5" y="16.3" width="12.5" height="3.4" rx="1.7" fill="#3c4a63" opacity="0.75"/>
+  <rect x="6.5" y="24.6" width="15" height="3.4" rx="1.7" fill="#3c4a63"/>
+  <!-- Import arrow: the list gains an entry. -->
+  <path d="M24.6 20.6v6.6" stroke="url(#msArrow)" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M21.2 24.2 24.6 27.7l3.4-3.5" fill="none" stroke="url(#msArrow)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

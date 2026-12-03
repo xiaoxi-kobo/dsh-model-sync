@@ -1,0 +1,5 @@
+# dsh-model-sync bundle patch: one row, host half only — the plugin owns a
+# model-facing tool, not a browser surface.
+- insert:
+    - id: model-sync
+      name: 'dsh-model-sync'

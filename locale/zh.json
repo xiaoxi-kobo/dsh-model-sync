@@ -1,0 +1,5 @@
+{
+  "meta.title": "模型目录同步",
+  "meta.description": "把服务商目录里发布的模型导入某条路由的模型列表，只保留能通过真实 DSH 请求探测的那些。",
+  "meta.detail": "README.zh.md"
+}

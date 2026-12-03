@@ -1,0 +1,56 @@
+{
+  "name": "dsh-model-sync",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness plugin: import the models a provider catalog publishes into a route's model list, keeping only the ones that answer a real DSH request.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": {
+      "default": "./index.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.0"
+  },
+  "scripts": {
+    "check": "node --check index.js",
+    "harness": "node tests/harness.mjs"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "model-catalog",
+    "model-sync",
+    "opencode-go",
+    "llm-gateway"
+  ],
+  "license": "MIT",
+  "author": "xiaoxi-kobo",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiaoxi-kobo/dsh-model-sync.git"
+  },
+  "homepage": "https://github.com/xiaoxi-kobo/dsh-model-sync#readme"
+}
